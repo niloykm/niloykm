@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="228" viewBox="0 0 960 228" role="img" aria-labelledby="telemetry-title-light">
+  <title id="telemetry-title-light">Engineering Snapshot and Live GitHub Telemetry</title>
+  <defs>
+    <clipPath id="lang-bar-clip-light">
+      <rect x="36" y="92" width="456" height="10" rx="5" />
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="227" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
+
+  <!-- Header -->
+  <text x="36" y="33" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#09090B">ENGINEERING SNAPSHOT &amp; LIVE GITHUB TELEMETRY</text>
+  <text x="924" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#047857">SYNCED 2026-12-04 UTC</text>
+  <line x1="36" y1="50" x2="924" y2="50" stroke="#E4E4E7" stroke-width="1" />
+
+  <!-- Left column: Language Distribution -->
+  <text x="36" y="76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.5" fill="#52525B">LANGUAGE DISTRIBUTION (LIVE API)</text>
+  <rect x="36" y="92" width="456" height="10" rx="5" fill="#FAFAFA" />
+  <g clip-path="url(#lang-bar-clip-light)">
+      <rect x="36" y="92" width="326" height="10" fill="#3178C6" />
+      <rect x="362" y="92" width="119.5" height="10" fill="#D97706" />
+      <rect x="481.5" y="92" width="10.5" height="10" fill="#71717A" />
+  </g>
+
+    <g>
+      <circle cx="41" cy="128" r="4.5" fill="#3178C6" />
+      <text x="54" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#09090B">TypeScript</text>
+      <text x="231" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#52525B">71.5%</text>
+    </g>
+
+    <g>
+      <circle cx="277" cy="128" r="4.5" fill="#D97706" />
+      <text x="290" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#09090B">JavaScript</text>
+      <text x="467" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#52525B">26.2%</text>
+    </g>
+
+    <g>
+      <circle cx="41" cy="156" r="4.5" fill="#71717A" />
+      <text x="54" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#09090B">Other</text>
+      <text x="231" y="160" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#52525B">2.3%</text>
+    </g>
+
+  <!-- Vertical divider -->
+  <line x1="520" y1="64" x2="520" y2="204" stroke="#E4E4E7" stroke-width="1" />
+
+  <!-- Right column: Verified Profile Metrics -->
+
+    <g>
+      <text x="548" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.4" fill="#52525B">PUBLIC REPOSITORIES</text>
+      <text x="924" y="82" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#09090B">44 repos</text>
+      <line x1="548" y1="95" x2="924" y2="95" stroke="#E4E4E7" stroke-width="1" />
+    </g>
+
+    <g>
+      <text x="548" y="116" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.4" fill="#52525B">PRIMARY STACK</text>
+      <text x="924" y="116" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#09090B">TypeScript · Next.js · NestJS</text>
+      <line x1="548" y1="129" x2="924" y2="129" stroke="#E4E4E7" stroke-width="1" />
+    </g>
+
+    <g>
+      <text x="548" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.4" fill="#52525B">DSA &amp; ALGORITHMS</text>
+      <text x="924" y="150" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#09090B">200+ Problems Solved (C++)</text>
+      <line x1="548" y1="163" x2="924" y2="163" stroke="#E4E4E7" stroke-width="1" />
+    </g>
+
+    <g>
+      <text x="548" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.4" fill="#52525B">EDUCATION</text>
+      <text x="924" y="184" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#09090B">B.Sc. in CSE · Daffodil Int&apos;l Univ.</text>
+      
+    </g>
+</svg>

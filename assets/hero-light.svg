@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="276" viewBox="0 0 960 276" role="img" aria-labelledby="hero-title-light">
+  <title id="hero-title-light">Niloy Kumar Mohonta — Full-Stack Software Engineer</title>
+  <defs>
+    <pattern id="hero-grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#F4F4F5" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="275" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
+  <rect x="1" y="1" width="958" height="274" rx="11.5" fill="url(#hero-grid-light)" opacity="0.65" />
+
+  <!-- Top status row -->
+  <circle cx="42" cy="36" r="8" fill="#D1FAE5" />
+  <circle cx="42" cy="36" r="4.5" fill="#059669" />
+  <text x="60" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#52525B">OPEN TO FULL-STACK &amp; FRONTEND ROLES  ·  REMOTE / DHAKA, BD</text>
+  <text x="924" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#047857">niloykm.vercel.app</text>
+
+  <line x1="36" y1="60" x2="924" y2="60" stroke="#E4E4E7" stroke-width="1" />
+
+  <!-- Identity section -->
+  <text x="36" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.6" fill="#09090B">Niloy Kumar Mohonta</text>
+  <text x="36" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#52525B">
+    Full-Stack Software Engineer<tspan fill="#71717A">  ·  </tspan><tspan font-weight="600" fill="#047857">ScholarPASS</tspan>
+  </text>
+  <text x="36" y="157" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#52525B">TypeScript  ·  React  ·  Next.js App Router  ·  Node.js  ·  NestJS  ·  PostgreSQL  ·  MongoDB</text>
+
+  <!-- Impact cards -->
+
+    <g>
+      <rect x="36" y="180" width="284" height="72" rx="8" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1" />
+      <text x="54" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#047857">-30% Query Latency</text>
+      <text x="54" y="233" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#52525B">MongoDB aggregations · ScholarPASS</text>
+    </g>
+
+    <g>
+      <rect x="338" y="180" width="284" height="72" rx="8" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1" />
+      <text x="356" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#047857">3.2s -&gt; 1.5s LCP</text>
+      <text x="356" y="233" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#52525B">Core Web Vitals · TripBooking.ai</text>
+    </g>
+
+    <g>
+      <rect x="640" y="180" width="284" height="72" rx="8" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1" />
+      <text x="658" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#047857">15+ Live Systems</text>
+      <text x="658" y="233" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#52525B">EdTech, Clinical, SaaS &amp; DevTools</text>
+    </g>
+</svg>
