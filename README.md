@@ -21,11 +21,11 @@ Full-Stack Software Engineer at **[ScholarPASS](https://www.scholarpass.com/home
 
 ### Experience
 
-| Role & Organization | Timeline | Key Engineering Impact |
-| :--- | :--- | :--- |
-| **Full-Stack Software Engineer** — [ScholarPASS](https://www.scholarpass.com/home) (`Remote`) | `Nov 2025 – Present` | Built multi-tenant LMS & LaunchPad portals isolating student, sponsor, instructor, and admin workflows with JWT/OAuth 2.0 RBAC; cut MongoDB curriculum and catalog query latency by **30%** via compound-indexed aggregation pipelines. |
-| **Frontend Engineer (Contract)** — [TripBooking.ai](https://www.tripbooking.ai/) (`Dhaka`) | `Jan 2026 – Aug 2026` | Architected multi-vertical travel search & booking workflows across hotels, flights, cruises, and tours in Next.js & TypeScript; reduced Core Web Vitals LCP from **3.2s to 1.5s** using memoized state selectors and route-level optimization. |
-| **Frontend Developer** — TutorsPlan (`Dhaka`) | `Apr 2025 – Aug 2025` | Built marketplace interfaces, tutor scheduling matrices, and administrative analytics dashboards using Next.js, TypeScript, Zustand, and Redux Toolkit with WCAG AA compliant, zero-CLS responsive layouts. |
+| Role & Timeline | Key Engineering Impact |
+| :--- | :--- |
+| **Full-Stack Software Engineer**<br>[ScholarPASS](https://www.scholarpass.com/home) · Remote<br><sub>Nov 2025 – Present</sub> | Built multi-tenant LMS & LaunchPad portals isolating student, sponsor, instructor, and admin workflows with JWT/OAuth 2.0 RBAC; cut MongoDB curriculum and catalog query latency by **30%** via compound-indexed aggregation pipelines. |
+| **Frontend Engineer (Contract)**<br>[TripBooking.ai](https://www.tripbooking.ai/) · Dhaka<br><sub>Jan 2026 – Aug 2026</sub> | Architected multi-vertical travel search & booking workflows across hotels, flights, cruises, and tours in Next.js & TypeScript; reduced Core Web Vitals LCP from **3.2s to 1.5s** using memoized state selectors and route-level optimization. |
+| **Frontend Developer**<br>TutorsPlan · Dhaka<br><sub>Apr 2025 – Aug 2025</sub> | Built marketplace interfaces, tutor scheduling matrices, and administrative analytics dashboards using Next.js, TypeScript, Zustand, and Redux Toolkit with WCAG AA compliant, zero-CLS responsive layouts. |
 
 ---
 
@@ -33,14 +33,14 @@ Full-Stack Software Engineer at **[ScholarPASS](https://www.scholarpass.com/home
 
 #### Open-Source Full-Stack Flagships (Live Demo + Public Code)
 
-| System | Engineering Highlights | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **NewCare** | Clinical care coordination portal with 3-tier JWT RBAC, PostgreSQL transactional slot locking to prevent double bookings, and Playwright E2E coverage | `Next.js` · `NestJS` · `PostgreSQL` · `Playwright` | [Live](https://newcare.vercel.app/) · [Code](https://github.com/niloykm/newcare) |
-| **Niloy Inventory** | Enterprise multi-warehouse SKU telemetry & stock control platform with atomic decrement locks, purchase orders, transfers, and audit trails | `Next.js 15` · `React 19` · `Express` · `MongoDB` | [Live](https://niloyinventory.vercel.app/dashboard) · [Code](https://github.com/niloykm/inventory) |
-| **JobCraft ATS** | Full-stack job intake & ATS alignment workspace with SSRF-guarded URL parsing, deterministic skill-gap scoring, and PDF packet generation | `Next.js 15` · `NestJS` · `TypeScript` · `pdf-lib` | [Live](https://jobcraft-ats.vercel.app/) · [Code](https://github.com/niloykm/jobcraft-ai) |
-| **RoleCraft ATS** | Grounded job-matching & ATS-safe resume-tailoring monorepo powered by a Career Evidence Graph and live public job board sync | `Next.js` · `NestJS` · `TypeScript` | [Live](https://rolecraft-ats.vercel.app/) · [Code](https://github.com/niloykm/rolecraft-ats) |
-| **Ndemy LMS** | Full-stack EdTech LMS with heartbeat video completion telemetry, student enrollments, covered MongoDB indexes, and instructor studio | `Next.js` · `Node.js` · `Express` · `MongoDB` | [Live](https://ndemy-frontend.vercel.app/) · [Code](https://github.com/niloykm/edemy) |
-| **NoBot** | Sub-10ms passive bot detection & threat classification engine combining Canvas/WebGL/Audio entropy fingerprinting and JA4 TLS inspection | `React` · `TypeScript` · `Vite` · `Canvas/WebGL` | [Live](https://nobot.vercel.app/) · [Code](https://github.com/niloykm/Nobot) |
+| System & Stack | Engineering Highlights | Links |
+| :--- | :--- | :--- |
+| **NewCare**<br><sub>Next.js · NestJS · PostgreSQL · Playwright</sub> | Clinical care coordination portal with 3-tier JWT RBAC, PostgreSQL transactional slot locking to prevent double bookings, and Playwright E2E coverage | [Live](https://newcare.vercel.app/)&nbsp;·&nbsp;[Code](https://github.com/niloykm/newcare) |
+| **Niloy Inventory**<br><sub>Next.js 15 · React 19 · Express · MongoDB</sub> | Enterprise multi-warehouse SKU telemetry & stock control platform with atomic decrement locks, purchase orders, transfers, and audit trails | [Live](https://niloyinventory.vercel.app/dashboard)&nbsp;·&nbsp;[Code](https://github.com/niloykm/inventory) |
+| **JobCraft ATS**<br><sub>Next.js 15 · NestJS · TypeScript · pdf-lib</sub> | Full-stack job intake & ATS alignment workspace with SSRF-guarded URL parsing, deterministic skill-gap scoring, and PDF packet generation | [Live](https://jobcraft-ats.vercel.app/)&nbsp;·&nbsp;[Code](https://github.com/niloykm/jobcraft-ai) |
+| **RoleCraft ATS**<br><sub>Next.js · NestJS · TypeScript</sub> | Grounded job-matching & ATS-safe resume-tailoring monorepo powered by a Career Evidence Graph and live public job board sync | [Live](https://rolecraft-ats.vercel.app/)&nbsp;·&nbsp;[Code](https://github.com/niloykm/rolecraft-ats) |
+| **Ndemy LMS**<br><sub>Next.js · Node.js · Express · MongoDB</sub> | Full-stack EdTech LMS with heartbeat video completion telemetry, student enrollments, covered MongoDB indexes, and instructor studio | [Live](https://ndemy-frontend.vercel.app/)&nbsp;·&nbsp;[Code](https://github.com/niloykm/edemy) |
+| **NoBot**<br><sub>React · TypeScript · Vite · Canvas/WebGL</sub> | Sub-10ms passive bot detection & threat classification engine combining Canvas/WebGL/Audio entropy fingerprinting and JA4 TLS inspection | [Live](https://nobot.vercel.app/)&nbsp;·&nbsp;[Code](https://github.com/niloykm/Nobot) |
 
 <details>
 <summary>More Live Deployments (Transit, E-Commerce, Events &amp; Utilities)</summary>
