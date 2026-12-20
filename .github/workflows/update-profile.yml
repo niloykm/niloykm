@@ -2,8 +2,12 @@ name: Update Profile Telemetry SVGs
 
 on:
   schedule:
-    - cron: '0 6 * * *'
+    - cron: '0 6 * * 1'
   workflow_dispatch:
+
+concurrency:
+  group: update-profile-telemetry
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -20,19 +24,19 @@ jobs:
         with:
           node-version: 22
 
-      - name: Generate profile SVGs
+      - name: Generate telemetry SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/generate-svgs.mjs
+        run: node scripts/generate-svgs.mjs --telemetry-only
 
-      - name: Commit updated SVGs if changed
+      - name: Commit updated telemetry SVGs if changed
         run: |
-          if git diff --quiet assets/; then
-            echo "No SVG telemetry changes detected."
+          if git diff --quiet assets/telemetry-dark.svg assets/telemetry-light.svg; then
+            echo "No telemetry changes detected."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/*.svg
+          git add assets/telemetry-dark.svg assets/telemetry-light.svg
           git commit -m "chore: refresh GitHub telemetry SVGs"
           git push
